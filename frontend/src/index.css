@@ -1,0 +1,30 @@
+/* Make app fullscreen */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Ensure 3D canvas fits screen */
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  background: #f0f0f0; /* light background for contrast */
+}
+
+/* Style for sensor info panel */
+.sensor-panel {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
